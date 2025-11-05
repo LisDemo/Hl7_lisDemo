@@ -1,0 +1,105 @@
+2025-11-05 14:30:00,014(44) 0x000056d8 | [TRACE] | [CTestORU_R01](19) Test
+2025-11-05 14:30:00,016(46) 0x000056d8 | [TRACE] | [CORU_R01Adapter](18) Inital
+2025-11-05 14:30:00,017(47) 0x000056d8 | [TRACE] | [ORU_R01](20) CreateMessage
+2025-11-05 14:30:00,017(47) 0x000056d8 | [TRACE] | [ORU_R01](42) MSH|^~\&|URIT|CA-200|||20251105143000||ORU^R01|201503210001|p|2.3.1||||0||ASCII|||PID|1|11111111111|222222222222|116|FOX||10|M||||YEAR|||||||||||||||||||OBR|1|1231231|201503210001|URIT^CA-200|1||2015-03-02||||||normal...||SERUM|DocHello|test.dep|||||||||||||||||||||||||||||OBX|1|NM|1|ALT|10.9|g/L|10.0-20.0|N|||F||0.23|2015-03-02||operator1||OBX|2|NM|2|AST|12.0|g|11.0-22.0|N|||F||0.25|2015-03-02||operator1||OBX|3|NM|3|TP|11.3|L|30.0-50.0|N|||F||0.39|2015-03-02||operator1||
+2025-11-05 14:30:00,021(51) 0x000056d8 | [TRACE] | [CTestORU_R01](74) MSH|^~\&|URIT|CA-200|||20251105143000||ORU^R01|201503210001|p|2.3.1||||0||ASCII|||PID|1|11111111111|222222222222|116|FOX||10|M||||YEAR|||||||||||||||||||OBR|1|1231231|201503210001|URIT^CA-200|1||2015-03-02||||||normal...||SERUM|DocHello|test.dep|||||||||||||||||||||||||||||OBX|1|NM|1|ALT|10.9|g/L|10.0-20.0|N|||F||0.23|2015-03-02||operator1||OBX|2|NM|2|AST|12.0|g|11.0-22.0|N|||F||0.25|2015-03-02||operator1||OBX|3|NM|3|TP|11.3|L|30.0-50.0|N|||F||0.39|2015-03-02||operator1||
+2025-11-05 14:30:00,021(51) 0x000056d8 | [TRACE] | [ORU_R01](50) ParserMessage Len [485]
+2025-11-05 14:30:00,022(52) 0x000056d8 | [TRACE] | [CTestORU_R01](163) SampleID:201503210001
+SampleBarCode:1231231
+SampleType:SERUM
+PatName:FOX
+PatSex:M
+PatAge:10
+PatAgeUnit:YEAR
+PatInHospitalNo:11111111111
+PatOutHospitalNo:222222222222
+PatBedNo:116
+PatDepartment:test.dep
+PatDoctor:DocHello
+PatOperator:operator1
+PatCommentary:normal...
+PatCheckDate:2015-03-02
+PatEmergencyFlag:1
+ItemCode:1 ItemName:ALT ItemResult:10.9 ItemAbs:0.23 ItemUnit:g/L ItemValueRange:10.0-20.0 
+ItemCode:2 ItemName:AST ItemResult:12.0 ItemAbs:0.25 ItemUnit:g ItemValueRange:11.0-22.0 
+ItemCode:3 ItemName:TP ItemResult:11.3 ItemAbs:0.39 ItemUnit:L ItemValueRange:30.0-50.0 
+
+
+2025-11-05 14:30:00,051(82) 0x000056d8 | [TRACE] | [CACK_R01Adapter](19) Inital
+2025-11-05 14:30:00,051(82) 0x000056d8 | [TRACE] | [CTestACK_R01](32) MSH|^~\&|URIT|CA-200|||20251105143000||ACK^R01|201503230002|p|2.3.1||||||ASCII|||MSA|AA|201503230002|Message accepted|||0|
+2025-11-05 14:30:00,051(82) 0x000056d8 | [TRACE] | [ACK](36) ParserMessage Len [127]
+2025-11-05 14:30:00,052(83) 0x000056d8 | [TRACE] | [CTestACK_R01](59) StatusConfirmCode:AA
+MessageControlID:201503230002
+StatusText:Message accepted
+StatusCode:0
+ErrorCodeAndLoc:
+
+2025-11-05 14:30:00,068(98) 0x000056d8 | [TRACE] | [CQRY_Q2Adapter](19) Inital
+2025-11-05 14:30:00,068(98) 0x000056d8 | [TRACE] | [CTestQRY_Q02](33) MSH|^~\&|URIT|CA-200|||20251105143000||QRY^Q02|20251105143000|p|2.3.1||||||ASCII|||QRD|20251105143000|R|D|1|||RD|23423423423|OTH|||T|QRF|CA-200|20150101000000|20150323235959|||RCT|COR|ALL||
+2025-11-05 14:30:00,068(98) 0x000056d8 | [TRACE] | [QRY_Q02](37) ParserMessage Len [195]
+2025-11-05 14:30:00,068(98) 0x000056d8 | [TRACE] | [CTestQRY_Q02](60) QueryTime:20251105143000
+QueryID:1
+QueryBarCode:23423423423
+QueryRangeStartTime:20150101000000
+QueyRangeEndTime:20150323235959
+
+2025-11-05 14:30:00,079(109) 0x000056d8 | [TRACE] | [CQCK_Q02Adapter](19) Inital
+2025-11-05 14:30:00,079(109) 0x000056d8 | [TRACE] | [CTestQCK_Q02](35) MSH|^~\&|URIT|CA-200|||20251105143000||QCK^Q02|201503230001|p|2.3.1||||||ASCII|||MSA|AA|201503230001|Message accepted|||0|ERR|0|QAK|SR|OK|
+2025-11-05 14:30:00,079(109) 0x000056d8 | [TRACE] | [QCK_Q02](34) ParserMessage Len [145]
+2025-11-05 14:30:00,079(109) 0x000056d8 | [TRACE] | [CTestQCK_Q02](67) StatusConfirmCode:AA
+MessageControlID:201503230001
+StatusText:Message accepted
+StatusCode:0
+ErrorCodeAndLoc:0
+QueryTag:
+QueryResponseStatus:OK
+
+2025-11-05 14:30:00,098(128) 0x000056d8 | [TRACE] | [DSR_Q03Adapter](19) Inital
+2025-11-05 14:30:00,098(129) 0x000056d8 | [TRACE] | [CTestDSR_Q03](90) MSH|^~\&|URIT|CA-200|||20251105143000||DSR^Q03|201503210001|p|2.3.1||||||ASCII|||ERR|0|QAK|SR|OK|QRD|20251105143000|R|D|1|23423423423||RD||OTH|||T|QRF|CA-200|20150101000000|20150323235959|||RCT|COR|ALL||DSP|1||201503210001|||DSP|2||1231231|||DSP|3||SERUM|||DSP|4||FOX|||DSP|5||M|||DSP|6||10|||DSP|7||YEAR|||DSP|8||11111111111|||DSP|9||222222222222|||DSP|10||116|||DSP|11||test.dep|||DSP|12||DocHello|||DSP|13||operator1|||DSP|14||normal...|||DSP|15||2015-03-02|||DSP|16||1|||DSP|17||3|||DSP|18||1^ALT^0.23^10.9^g/L^10.0-20.0|||DSP|19||2^AST^0.25^12.0^g^11.0-22.0|||DSP|20||3^TP^0.39^11.3^L^30.0-50.0|||DSC|-1|
+2025-11-05 14:30:00,098(129) 0x000056d8 | [TRACE] | [DSR_Q03](41) ParserMessage Len [638]
+2025-11-05 14:30:00,098(129) 0x000056d8 | [TRACE] | [CTestDSR_Q03](238) [-1]
+ACK->
+StatusConfirmCode:
+MessageControlID:
+StatusText:
+StatusCode:
+ErrorCodeAndLoc:0
+QueryTag:
+QueryResponseStatus:OK
+QRY
+QueryTime:20251105143000
+QueryID:1
+QueryBarCode:23423423423
+QueryRangeStartTime:20150101000000
+QueyRangeEndTime:20150323235959
+Patient
+SampleID:201503210001
+SampleBarCode:1231231
+SampleType:SERUM
+PatName:FOX
+PatSex:M
+PatAge:10
+PatAgeUnit:YEAR
+PatInHospitalNo:11111111111
+PatOutHospitalNo:222222222222
+PatBedNo:116
+PatDepartment:test.dep
+PatDoctor:DocHello
+PatOperator:operator1
+PatCommentary:normal...
+PatCheckDate:2015-03-02
+PatEmergencyFlag:1
+ItemCode:1 ItemName:ALT ItemResult:10.9 ItemAbs:0.23 ItemUnit:g/L ItemValueRange:10.0-20.0 
+ItemCode:2 ItemName:AST ItemResult:12.0 ItemAbs:0.25 ItemUnit:g ItemValueRange:11.0-22.0 
+ItemCode:3 ItemName:TP ItemResult:11.3 ItemAbs:0.39 ItemUnit:L ItemValueRange:30.0-50.0 
+
+
+2025-11-05 14:30:00,168(199) 0x000056d8 | [TRACE] | [CACK_Q03Adapter](19) Inital
+2025-11-05 14:30:00,168(199) 0x000056d8 | [TRACE] | [CTestACK_Q03](34) MSH|^~\&|URIT|CA-200|||20251105143000||ACK^Q03|201503230002|p|2.3.1||||||ASCII|||MSA|AA|201503230002|Message accepted|||0|ERR|0|
+2025-11-05 14:30:00,169(200) 0x000056d8 | [TRACE] | [ACK](36) ParserMessage Len [134]
+2025-11-05 14:30:00,169(200) 0x000056d8 | [TRACE] | [CTestACK_Q03](61) StatusConfirmCode:AA
+MessageControlID:201503230002
+StatusText:Message accepted
+StatusCode:0
+ErrorCodeAndLoc:0
+

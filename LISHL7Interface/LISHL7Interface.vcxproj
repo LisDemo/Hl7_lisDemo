@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AB7FA44A-4476-43BB-B496-FCB0E0C1E5B0}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>LISHL7Interface</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_USRDLL;LISHL7INTERFACE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>Disabled</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;LISHL7INTERFACE_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)API;$(ProjectDir)ThirdParty\Boost;$(ProjectDir)ThirdParty\log4cxx;$(ProjectDir)ThirdParty\log4cxx\include</AdditionalIncludeDirectories>
+      <AssemblerOutput>All</AssemblerOutput>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>$(ProjectDir)ThirdParty\Boost\stage\lib\libboost_regex-vc100-mt-1_56.lib;$(ProjectDir)ThirdParty\log4cxx\lib\RuntimeMD\log4cxx.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateMapFile>true</GenerateMapFile>
+      <MapExports>true</MapExports>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="API\adapter\AbstractAdapter.cpp" />
+    <ClCompile Include="API\adapter\ACK_Q03Adapter.cpp" />
+    <ClCompile Include="API\adapter\ACK_R01Adapter.cpp" />
+    <ClCompile Include="API\adapter\ACKStatus.cpp" />
+    <ClCompile Include="API\adapter\CalibInfo.cpp" />
+    <ClCompile Include="API\adapter\DSCInfo.cpp" />
+    <ClCompile Include="API\adapter\DSR_Q03Adapter.cpp" />
+    <ClCompile Include="API\adapter\ORU_R01Adapter.cpp" />
+    <ClCompile Include="API\adapter\ORU_R01_CALIBAdapter.cpp" />
+    <ClCompile Include="API\adapter\ORU_R01_QCAdapter.cpp" />
+    <ClCompile Include="API\adapter\PatientInfo.cpp" />
+    <ClCompile Include="API\adapter\QCInfo.cpp" />
+    <ClCompile Include="API\adapter\QCKStatus.cpp" />
+    <ClCompile Include="API\adapter\QCK_Q02Adapter.cpp" />
+    <ClCompile Include="API\adapter\QRY_Q02Adapter.cpp" />
+    <ClCompile Include="API\adapter\QRY_Q02Condition.cpp" />
+    <ClCompile Include="API\adapter\SamResult.cpp" />
+    <ClCompile Include="API\HL7Generic.cpp" />
+    <ClCompile Include="API\messages\ACK.cpp" />
+    <ClCompile Include="API\messages\DSR_Q03.cpp" />
+    <ClCompile Include="API\messages\ORU_R01.cpp" />
+    <ClCompile Include="API\messages\QCK_Q02.cpp" />
+    <ClCompile Include="API\messages\QRY_Q02.cpp" />
+    <ClCompile Include="API\segments\DSCseg.cpp" />
+    <ClCompile Include="API\segments\DSPseg.cpp" />
+    <ClCompile Include="API\segments\ERRseg.cpp" />
+    <ClCompile Include="API\segments\HL7Segment.cpp" />
+    <ClCompile Include="API\segments\MSAseg.cpp" />
+    <ClCompile Include="API\segments\MSHseg.cpp" />
+    <ClCompile Include="API\segments\OBRseg.cpp" />
+    <ClCompile Include="API\segments\OBXseg.cpp" />
+    <ClCompile Include="API\segments\PIDseg.cpp" />
+    <ClCompile Include="API\segments\QAKseg.cpp" />
+    <ClCompile Include="API\segments\QRDseg.cpp" />
+    <ClCompile Include="API\segments\QRFseg.cpp" />
+    <ClCompile Include="ThirdParty\log4cxx\log4cxxinc.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="API\adapter\AbstractAdapter.h" />
+    <ClInclude Include="API\adapter\ACK_Q03Adapter.h" />
+    <ClInclude Include="API\adapter\ACK_R01Adapter.h" />
+    <ClInclude Include="API\adapter\ACKStatus.h" />
+    <ClInclude Include="API\adapter\CalibInfo.h" />
+    <ClInclude Include="API\adapter\DSCInfo.h" />
+    <ClInclude Include="API\adapter\DSR_Q03Adapter.h" />
+    <ClInclude Include="API\adapter\ORU_R01Adapter.h" />
+    <ClInclude Include="API\adapter\ORU_R01_CALIBAdapter.h" />
+    <ClInclude Include="API\adapter\ORU_R01_QCAdapter.h" />
+    <ClInclude Include="API\adapter\PatientInfo.h" />
+    <ClInclude Include="API\adapter\QCInfo.h" />
+    <ClInclude Include="API\adapter\QCKStatus.h" />
+    <ClInclude Include="API\adapter\QCK_Q02Adapter.h" />
+    <ClInclude Include="API\adapter\QRY_Q02Adapter.h" />
+    <ClInclude Include="API\adapter\QRY_Q02Condition.h" />
+    <ClInclude Include="API\adapter\SamResult.h" />
+    <ClInclude Include="API\HL7Define.h" />
+    <ClInclude Include="API\HL7Generic.h" />
+    <ClInclude Include="API\HL7MsgAPI.h" />
+    <ClInclude Include="API\messages\ACK.h" />
+    <ClInclude Include="API\messages\DSR_Q03.h" />
+    <ClInclude Include="API\messages\ORU_R01.h" />
+    <ClInclude Include="API\messages\QCK_Q02.h" />
+    <ClInclude Include="API\messages\QRY_Q02.h" />
+    <ClInclude Include="API\segments\DSCseg.h" />
+    <ClInclude Include="API\segments\DSPseg.h" />
+    <ClInclude Include="API\segments\ERRseg.h" />
+    <ClInclude Include="API\segments\MSAseg.h" />
+    <ClInclude Include="API\segments\MSHseg.h" />
+    <ClInclude Include="API\segments\OBRseg.h" />
+    <ClInclude Include="API\segments\OBXseg.h" />
+    <ClInclude Include="API\segments\PIDseg.h" />
+    <ClInclude Include="API\segments\QAKseg.h" />
+    <ClInclude Include="API\segments\QRDseg.h" />
+    <ClInclude Include="API\segments\QRFseg.h" />
+    <ClInclude Include="API\segments\HL7Segment.h" />
+    <ClInclude Include="ThirdParty\log4cxx\log4cxxinc.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

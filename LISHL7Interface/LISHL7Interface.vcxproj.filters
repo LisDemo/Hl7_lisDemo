@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\API">
+      <UniqueIdentifier>{2193b37e-45b5-47c0-9978-efeb238ee0af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\API\segments">
+      <UniqueIdentifier>{e783aad9-44c0-472a-9ebc-6dc81df6c52a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\API\messages">
+      <UniqueIdentifier>{5b283954-3b48-4df6-8daa-1bf968ab292a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\API\adapter">
+      <UniqueIdentifier>{b580cb49-c74c-4f6e-888f-dd639d7e0374}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ThirdParty">
+      <UniqueIdentifier>{9f13625a-5443-463d-b39e-57357ba77446}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ThirdParty\log4cxx">
+      <UniqueIdentifier>{1f0ff6f8-5dcd-4c7e-b273-1c0ba01be86c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="API\HL7Define.h">
+      <Filter>Source Files\API</Filter>
+    </ClInclude>
+    <ClInclude Include="API\HL7MsgAPI.h">
+      <Filter>Source Files\API</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\DSCseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\DSPseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\ERRseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\MSAseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\MSHseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\OBRseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\OBXseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\PIDseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\QRDseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\QRFseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\QAKseg.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\messages\ACK.h">
+      <Filter>Source Files\API\messages</Filter>
+    </ClInclude>
+    <ClInclude Include="API\messages\DSR_Q03.h">
+      <Filter>Source Files\API\messages</Filter>
+    </ClInclude>
+    <ClInclude Include="API\messages\ORU_R01.h">
+      <Filter>Source Files\API\messages</Filter>
+    </ClInclude>
+    <ClInclude Include="API\messages\QCK_Q02.h">
+      <Filter>Source Files\API\messages</Filter>
+    </ClInclude>
+    <ClInclude Include="API\messages\QRY_Q02.h">
+      <Filter>Source Files\API\messages</Filter>
+    </ClInclude>
+    <ClInclude Include="API\segments\HL7Segment.h">
+      <Filter>Source Files\API\segments</Filter>
+    </ClInclude>
+    <ClInclude Include="API\HL7Generic.h">
+      <Filter>Source Files\API</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ORU_R01Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\SamResult.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\PatientInfo.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ACKStatus.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ACK_R01Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ACK_Q03Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\QRY_Q02Condition.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\QRY_Q02Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\QCKStatus.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\QCK_Q02Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\DSR_Q03Adapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\CalibInfo.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\QCInfo.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ORU_R01_CALIBAdapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\ORU_R01_QCAdapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\DSCInfo.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="API\adapter\AbstractAdapter.h">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\log4cxx\log4cxxinc.h">
+      <Filter>Source Files\ThirdParty\log4cxx</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="API\messages\QRY_Q02.cpp">
+      <Filter>Source Files\API\messages</Filter>
+    </ClCompile>
+    <ClCompile Include="API\messages\ACK.cpp">
+      <Filter>Source Files\API\messages</Filter>
+    </ClCompile>
+    <ClCompile Include="API\messages\DSR_Q03.cpp">
+      <Filter>Source Files\API\messages</Filter>
+    </ClCompile>
+    <ClCompile Include="API\messages\ORU_R01.cpp">
+      <Filter>Source Files\API\messages</Filter>
+    </ClCompile>
+    <ClCompile Include="API\messages\QCK_Q02.cpp">
+      <Filter>Source Files\API\messages</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\DSCseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\DSPseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\ERRseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\MSAseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\MSHseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\OBRseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\OBXseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\PIDseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\QAKseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\QRDseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\QRFseg.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\segments\HL7Segment.cpp">
+      <Filter>Source Files\API\segments</Filter>
+    </ClCompile>
+    <ClCompile Include="API\HL7Generic.cpp">
+      <Filter>Source Files\API</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ORU_R01Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\SamResult.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\PatientInfo.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ACKStatus.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ACK_R01Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ACK_Q03Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\QRY_Q02Condition.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\QRY_Q02Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\QCKStatus.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\QCK_Q02Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\DSR_Q03Adapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\CalibInfo.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\QCInfo.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ORU_R01_CALIBAdapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\ORU_R01_QCAdapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\DSCInfo.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="API\adapter\AbstractAdapter.cpp">
+      <Filter>Source Files\API\adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\log4cxx\log4cxxinc.cpp">
+      <Filter>Source Files\ThirdParty\log4cxx</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

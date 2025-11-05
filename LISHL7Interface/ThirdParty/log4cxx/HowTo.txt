@@ -1,0 +1,25 @@
+log4cxx使用方法
+1.Include:
+$(SolutionDir)ThirdParty\log4cxx;$(SolutionDir)ThirdParty\log4cxx\include;$(SolutionDir)ThirdParty\Boost
+Or注意路径是否合法，如空格等
+.\ThirdParty\log4cxx;.\ThirdParty\log4cxx\include;.\ThirdParty\Boost
+
+2.lib:
+$(SolutionDir)ThirdParty\log4cxx\lib\log4cxx.lib
+Or
+.\ThirdParty\log4cxx\lib\log4cxx.lib
+
+3.StdAfx.h(26):#include "ThirdParty/log4cxx/log4cxxinc.h"
+
+4.add to proj
+Source Files\Log\log4cxxinc.h
+Source Files\Log\log4cxxinc.cpp
+
+InitLog("log4cxx.properties");
+
+LOG_DEBUG(LOG4CXX_LOCATION.getClassName(), boost::format("%s %s") % strIP % strPort);
+
+5.Run, add follow file to exe dir
+log4cxx.dll
+log4cxx.properties
+tail tools maybe
